@@ -20,5 +20,5 @@ El escenario consta de varias partes:
 
 **Esquema del escenario:**
 
-
+``![Esquema principal](https://github.com/emiliosmoreno/atc-simulator/blob/master/documentacion/img/esquema.PNG)
 
