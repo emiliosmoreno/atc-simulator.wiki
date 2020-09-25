@@ -8,7 +8,7 @@ La idea que pretendo es construir algo parecido a este juego: http://www.atc-sim
 
 Como metodología de trabajo, intentaré definir una serie de iteraciones previos al desarrollo, con el fin de conseguir el objetivo final.
 
-## Metología
+## Metodología
 
 A modo introductorio, se ha seguido para montar esta metología, el siguiente artículo: https://nvie.com/posts/a-successful-git-branching-model/
 
