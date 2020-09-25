@@ -18,3 +18,7 @@ El escenario consta de varias partes:
 - **La zona de generación**: es el área, no visible, donde se generarán los aviones que sobrevolarán posteriormente el espacio aéreo. Dentro de esta zona se incluye el aeropuerto, que está dentro del espacio aéreo, de donde despegarán aviones. Sólo habrá un aeropuerto, inicialmente.
 - **Checkpoints o puntos de referencia en el espacio aéreo:** son puntos diferenciables en el espacio aéreo, propios de la orografía de la zona, puntos de interés, y que el controlador podrá usar como puntos de referencia para controlar los aviones.
 
+**Esquema del escenario:**
+
+
+
