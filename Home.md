@@ -14,10 +14,10 @@ A modo introductorio, se ha seguido para montar esta metología, el siguiente ar
 
 Existirán diferentes branch de trabajo:
 
-    **master:** Es la versión liberada
+**master:** Es la versión liberada
 
-    **develop:** Es el branch de desarrollo. Cualquier funcionalidad nueva deberá partir de esta rama 
+**develop:** Es el branch de desarrollo. Cualquier funcionalidad nueva deberá partir de esta rama 
 
-    **feature-*:** Puede existir tantas como funcionalidades en vuelo existan
+**feature-*:** Puede existir tantas como funcionalidades en vuelo existan
 
-    **hotfix-*:** Pueden existir tantas como errores estén abiertos. Al cerrar el bug asociado, se eliminará la rama.
+**hotfix-*:** Pueden existir tantas como errores estén abiertos. Al cerrar el bug asociado, se eliminará la rama.
