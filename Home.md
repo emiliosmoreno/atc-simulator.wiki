@@ -10,9 +10,9 @@ Como metodología de trabajo, intentaré definir una serie de iteraciones previo
 
 ## Metodología
 
-A modo introductorio, se ha seguido para montar esta metología, el siguiente artículo: https://nvie.com/posts/a-successful-git-branching-model/
+A modo introductorio, se ha seguido para montar esta metodología, el siguiente artículo: https://nvie.com/posts/a-successful-git-branching-model/
 
-Existirán diferentes branch de trabajo:
+Existirán diferentes ramas de trabajo:
 
 **master:** Es la versión liberada
 
